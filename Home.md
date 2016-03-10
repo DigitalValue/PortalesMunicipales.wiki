@@ -1,11 +1,11 @@
 Changelog PM v7.5.3
 ===================
 
-(206)	Filtro de incidencias del panel de control aplica a la exporación a csv
-(1)	El simulador de APP no permite escribir en el campo observaciones de la cita sin activar touch. Ver 88
-(2)	Cambiar el simulador del APP para que gestione el click en Buzon ciudadanos y otros sitios. ver 61
-(3)	eliminar cache de noticias/eventos/avisos en simulador del app
-(13)	enviar un contenido publicado por email. Boletines
++(206)	Filtro de incidencias del panel de control aplica a la exporación a csv
++(1)	El simulador de APP no permite escribir en el campo observaciones de la cita sin activar touch. Ver 88
++(2)	Cambiar el simulador del APP para que gestione el click en Buzon ciudadanos y otros sitios. ver 61
++(3)	eliminar cache de noticias/eventos/avisos en simulador del app
++(13)	enviar un contenido publicado por email. Boletines
 16	Categorías en buzon ciudadano. Ocultar selector cuando no hayan categorias que elegir. Eliminar obligatoriedad
 32	Crear una presentación para mostrar mapa oculto en una solapa o con boton de despliegue
 37	Al compartir una noticia en facebook no se usa la imagen asignada a la noticia
